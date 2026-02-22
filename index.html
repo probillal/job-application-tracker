@@ -6,6 +6,12 @@
     <title>JOb Tracker Website</title>
     <!-- tailwind cdn -->
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- daisyUI cdn -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
     <!-- fonts awesome cdn -->
     <link
       rel="stylesheet"
@@ -60,7 +66,19 @@
           <h2 class="text-xl font-semibold text-[#002C5C]">Available Jobs</h2>
           <p id="jobCount" class="text-[#002C5C]">0 jobs</p>
         </div>
+        <!-- tabs -->
+        <div class="flex gap-3 mb-6">
+          <button class="btn activeTab" data-tab="all">All</button>
+          <button class="btn" data-tab="interview">Interview</button>
+          <button class="btn" data-tab="rejected">Rejected</button>
+        </div>
+        <!-- job container -->
+        <div
+          id="job-container"
+          class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"
+        ></div>
       </section>
     </main>
+    <script src="./js/script.js"></script>
   </body>
 </html>
